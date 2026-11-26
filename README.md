@@ -63,17 +63,6 @@ Optional fields:
 
 The response is `{ ok, rendering, title, hook, caption, videoPrompt }`.
 
-## Development
-
-[`generate_workflow.py`](generate_workflow.py) builds the JSON. `python test_workflow.py` runs 10 tests:
-- structure and the poll loop;
-- a check that no secrets are in the JSON;
-- the dry-run default and input limits;
-- concept parsing, hashtag clean-up and the video request;
-- finding the Omni file and the review message.
-
-The Code-node logic in these tests runs in Node.js.
-
 ## Costs and limits
 
 - Concept: one Gemini 2.5 Flash call, a fraction of a cent.
