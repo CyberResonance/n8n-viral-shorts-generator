@@ -76,8 +76,6 @@ Verified on 2026-10-27 on a self-hosted n8n:
 - **Dry run:** a real Gemini call returned a valid concept.
 - **Render path:** ran end to end to the Discord review step, with the Omni, Drive and Discord outputs pinned, so no paid video was rendered. The Omni request and poll logic are the same as in a production workflow that rendered clips successfully.
 
-10 local tests pass.
-
 ## License
 
 MIT, see [LICENSE](LICENSE). Built by [CyberResonance](https://cyberresonance.io).
